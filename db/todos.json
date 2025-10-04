@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Buy groceries",
+        "body": "Milk, Bread, Eggs, Butter",
+        "createdAt": "2024-06-01T10:00:00Z"
+    },
+    {
+        "id": 2,
+        "title": "Call Alice",
+        "body": "Discuss the project details",
+        "createdAt": "2024-06-02T14:30:00Z"
+    },
+    {
+        "id": 3,
+        "title": "Workout",
+        "body": "30 minutes of cardio",
+        "createdAt": "2024-06-03T07:00:00Z"
+    },
+    {
+        "id": 4,
+        "title": "Enroll to Next Level Bootcamp",
+        "body": "I want to be a Typescript Technocrat",
+        "createdAt": "2025-10-04T16:45:02.649Z"
+    }
+]
